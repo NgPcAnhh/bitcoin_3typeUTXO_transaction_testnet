@@ -1,0 +1,11 @@
+{
+  "name": "pcanh.json",
+  "network": "regtest",
+  "createdAt": "2025-09-27T13:54:32.754Z",
+  "privateKey": "cU5vLHoEurqpq4febbWG9DWHgmWGNwo5Sc4mpci8AeeY6KYDDMfs",
+  "publicKey": "033adfa062476eb914307f792aea71eef9b3b136345cb568c675783ffb7dfcc7ad",
+  "addresses": {
+    "p2pkh": "mk8wkb97nU7Ed2eLp1vZTUjFXV8Ptiwb8T",
+    "p2wpkh": "bcrt1qx2hsvcr5mfrp3gemmhkt495829st9fk4cmql0n"
+  }
+}
